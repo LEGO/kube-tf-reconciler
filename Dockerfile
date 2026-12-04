@@ -15,7 +15,7 @@ ARG DATE
 RUN --mount=type=cache,target=/root/.cache/go-build \
     CGO_ENABLED=0 go build -ldflags "-X cmd.commit=$SHA -X cmd.date=$DATE" -o krec main.go
 
-FROM artifactory.novus.legogroup.io/cgr/chainguard-base:latest@sha256:9879345765f1f0f04b2a703e2a3a444a3ce9d36a72ed1b234629ff7c09bc9e45 AS krec
+FROM artifactory.novus.legogroup.io/cgr/chainguard-base:latest@sha256:4931f399a134a14589b511d0337d9834b786f7bfc4153e34a4f4371b6e2ced40 AS krec
 
 RUN apk add --no-cache git openssh-client
 
