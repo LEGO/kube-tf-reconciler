@@ -1,4 +1,4 @@
-FROM artifactory.novus.legogroup.io/cgr/go:1.27.4@sha256:92b60833a7a1e6f4d5bc7381a5c2126f215643158f2ba2a64aaeed904de29790 AS build
+FROM artifactory.novus.legogroup.io/cgr/go:1.27.5@sha256:398c69819d06c7dbad275813e37504008e842be59a771c208a79584a500d6059 AS build
 
 # Install Delve debugger from source
 RUN go install github.com/go-delve/delve/cmd/dlv@latest
