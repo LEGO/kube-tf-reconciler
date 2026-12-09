@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM artifactory.novus.legogroup.io/cgr/go:1.27.4@sha256:011ef78e704a8bec9fbc43c46071e7b798c42d7bd9e7ee78ab61bf46708dd259 AS build
+FROM --platform=$BUILDPLATFORM artifactory.novus.legogroup.io/cgr/go:1.27.5@sha256:398c69819d06c7dbad275813e37504008e842be59a771c208a79584a500d6059 AS build
 
 WORKDIR /src
 
