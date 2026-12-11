@@ -43,7 +43,7 @@ jobs:
       - name: Setup Docker Buildx 🛠️
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 
-      - uses: jfrog/setup-jfrog-cli@4c2f06da03095113100534a16d58d8a252680949 # v5.3.5
+      - uses: jfrog/setup-jfrog-cli@49e6499259d3300095fb184a0f6c137d1d56693b # v5.3.6
         id: jfrog-cli
         env:
           JF_URL: https://artifactory.novus.legogroup.io
