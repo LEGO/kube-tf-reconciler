@@ -21,6 +21,6 @@ RUN --mount=type=cache,target=/root/.cache/go-build \
 
 # git-base is a custom assembly image based on cgr/static with git and openssh-client added on top.
 # the cgr/git image includes much more, which would bloat the size and dependency footprint
-FROM artifactory.novus.legogroup.io/cgr/git-base@sha256:5c6cfb71874cad8eb32f963f4c0e711bd3bbed3f7ae68b60e87345b1de4e0fc7 AS krec
+FROM artifactory.novus.legogroup.io/cgr/git-base@sha256:39eac6e0d85973071ae31ecdf57c4105fafa68f8ca34a5d48a072af2676e77b1 AS krec
 COPY --from=build /src/krec /usr/local/bin/krec
 ENTRYPOINT ["krec", "operator"]
